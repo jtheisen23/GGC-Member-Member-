@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0 0% 100%;
+  --foreground: 220 13% 12%;
+  --muted: 220 14% 96%;
+  --muted-foreground: 220 9% 46%;
+  --border: 220 13% 90%;
+  --input: 220 13% 90%;
+}
+
+html, body {
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.btn {
+  @apply inline-flex items-center justify-center gap-2 rounded-md px-4 py-2 text-sm font-medium transition-colors disabled:opacity-50 disabled:pointer-events-none;
+}
+.btn-primary { @apply bg-fairway-600 text-white hover:bg-fairway-700; }
+.btn-secondary { @apply bg-zinc-100 text-zinc-900 hover:bg-zinc-200; }
+.btn-ghost { @apply hover:bg-zinc-100; }
+.btn-danger { @apply bg-red-600 text-white hover:bg-red-700; }
+
+.input {
+  @apply w-full rounded-md border border-zinc-300 bg-white px-3 py-2 text-sm placeholder:text-zinc-400 focus:outline-none focus:ring-2 focus:ring-fairway-500 focus:border-transparent;
+}
+
+.card {
+  @apply rounded-lg border border-zinc-200 bg-white shadow-sm;
+}
+
+.badge {
+  @apply inline-flex items-center rounded-full px-2 py-0.5 text-xs font-medium;
+}
+.badge-green { @apply bg-fairway-100 text-fairway-700; }
+.badge-amber { @apply bg-amber-100 text-amber-700; }
+.badge-red   { @apply bg-red-100 text-red-700; }
+.badge-zinc  { @apply bg-zinc-100 text-zinc-700; }
